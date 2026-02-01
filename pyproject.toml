@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apiaudit"
+version = "0.1.0"
+description = "API endpoint security linter for Flask, FastAPI, and Django"
+readme = "README.md"
+authors = [
+    {name = "Kris Kimmerle", email = "kris@kimmerle.dev"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+keywords = ["security", "linter", "api", "flask", "fastapi", "django", "static-analysis"]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/apiaudit"
+Repository = "https://github.com/kriskimmerle/apiaudit"
+Issues = "https://github.com/kriskimmerle/apiaudit/issues"
+
+[project.scripts]
+apiaudit = "apiaudit:main"
+
+[tool.setuptools]
+py-modules = ["apiaudit"]
